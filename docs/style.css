@@ -1,0 +1,24 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+img {
+    border-radius: 100%;
+    position: absolute;
+    right: 150px;
+    
+}
+
+.cabecalho {
+    display: flex;
+    margin: 2rem;
+    padding: 0.6rem;
+    
+}
+
+#nome {
+    font-size: large;
+    text-align: center;
+    
+}
