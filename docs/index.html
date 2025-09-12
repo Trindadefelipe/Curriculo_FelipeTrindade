@@ -1,71 +1,146 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Felipe Gabriel Alves Trindade</title>
 </head>
-<body>
-    <div class="cabecalho">
-        <h1 id="nome">Felipe Gabriel Alves Trindade</h1>        
-        <img src="C:\Users\FELIPEGABRIELALVESTR\Downloads\Felipe Trindade.jpeg" alt="Felipe Trindade" width="100px">
-    </div>
 
+<body>
+
+    <nav id="menu" class="menu"> <!-- tag para agrupar um conjunto de links de navegação-->
+        <ul> <!-- Lista não ordenada-->
+            <li>
+                <a href="#sec1">
+                    <span class="icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="black">
+                            <path
+                                d="M240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h480q33 0 56.5 23.5T800-800v640q0 33-23.5 56.5T720-80H240Zm0-80h480v-640h-80v280l-100-60-100 60v-280H240v640Zm0 0v-640 640Zm200-360 100-60 100 60-100-60-100 60Z" />
+                        </svg>
+                        <!-- tag usada para fazer formas, icones, graficos e etc. vetorial então nao perde qualidade-->
+                    </span>
+                    <span class="text"> Informações Pessoais </span>
+                </a>
+            </li>
+            <li>
+                <a href="#sec2">
+                    <span class="icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="black">
+                            <path
+                                d="M240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h480q33 0 56.5 23.5T800-800v640q0 33-23.5 56.5T720-80H240Zm0-80h480v-640h-80v280l-100-60-100 60v-280H240v640Zm0 0v-640 640Zm200-360 100-60 100 60-100-60-100 60Z" />
+                        </svg>
+                    </span>
+                    <span class="text"> Objetivo </span>
+                </a>
+            </li>
+            <li>
+                <a href="#sec3">
+                    <span class="icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="black">
+                            <path
+                                d="M240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h480q33 0 56.5 23.5T800-800v640q0 33-23.5 56.5T720-80H240Zm0-80h480v-640h-80v280l-100-60-100 60v-280H240v640Zm0 0v-640 640Zm200-360 100-60 100 60-100-60-100 60Z" />
+                        </svg>
+                    </span>
+                    <span class="text"> Resumo de Qualificações</span>
+                </a>
+            </li>
+            <li>
+                <a href="#sec4">
+                    <span class="icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="black">
+                            <path
+                                d="M240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h480q33 0 56.5 23.5T800-800v640q0 33-23.5 56.5T720-80H240Zm0-80h480v-640h-80v280l-100-60-100 60v-280H240v640Zm0 0v-640 640Zm200-360 100-60 100 60-100-60-100 60Z" />
+                        </svg>
+                    </span>
+                    <span class="text"> Experiências Profissionais</span>
+                </a>
+            </li>
+            <li>
+                <a href="#sec5">
+                    <span class="icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="black">
+                            <path
+                                d="M240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h480q33 0 56.5 23.5T800-800v640q0 33-23.5 56.5T720-80H240Zm0-80h480v-640h-80v280l-100-60-100 60v-280H240v640Zm0 0v-640 640Zm200-360 100-60 100 60-100-60-100 60Z" />
+                        </svg>
+                    </span>
+                    <span class="text"> Formação Acadêmica</span>
+                </a>
+            </li>
+            <li>
+                <a href="#sec6">
+                    <span class="icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="black">
+                            <path
+                                d="M240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h480q33 0 56.5 23.5T800-800v640q0 33-23.5 56.5T720-80H240Zm0-80h480v-640h-80v280l-100-60-100 60v-280H240v640Zm0 0v-640 640Zm200-360 100-60 100 60-100-60-100 60Z" />
+                        </svg>
+                    </span>
+                    <span class="text"> Habilidades</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
     <div>
-        <div class="menu">
-            <nav>
-                <ul>
-                    <li><a href="#sec1">Sessão 1 - Informações Pessoais</a></li>
-                    <li><a href="#sec2">Sessão 2 - Objetivo</a></li>
-                    <li><a href="#sec3">Sessão 3 - Resumo de Qualificações </a></li>
-                    <li><a href="#sec4">Sessão 4 - Experiência Profissional</a></li>
-                    <li><a href="#sec5">Sessão 5 - Formação Acadêmica</a></li>
-                    <li><a href="#sec6">Sessão 6 - Habilidades</a></li>
-                </ul>
-            </nav>
+        <div id="cabecalho">
+            <h1>Felipe Gabriel Alves Trindade</h1>
+            <h2></h2>
+            <img src="C:\Users\Usuario\OneDrive\Área de Trabalho\Dev Web\Curriculo_FelipeTrindade-main\docs\images\Felipetrindade.jpeg"
+                alt="Felipe Trindade" width="200px"> <!-- width para ajustar o tamanho da imagem-->
         </div>
-        <div class="conteudo">
-            <section id="sec1">
+
+        <div id="conteudo">
+            <section id="sec1" class="centralizar">
+                <!-- tag utilizada para agrupar conteudo relacionado, como um container-->
                 <h2>Informações pessoais</h2>
                 <ul>
                     <li>E-mail: trindade.felipegabriel@gmail.com</li>
-                    <li><a href="https://github.com/Trindadefelipe"> GitHub: Trindadefelipe</a></li>
+                    <li><a href="https://github.com/Trindadefelipe" target="_blank"> GitHub: Trindadefelipe</a></li>
                     <li>Contato: (43) 98475-8013</li>
                     <li>Nascimento: 23/11/2000</li>
                 </ul>
             </section>
 
-            <section id="sec2">
+            <section id="sec2" class="centralizar">
                 <h2>Objetivo</h2>
                 <p>
-                    Atuar na área da Tecnologia da informação com foco em desenvolvimento profissional contínuo e contribuição ativa para resultados de equipe.
+                    Atuar na área da Tecnologia da informação com foco em desenvolvimento profissional contínuo e
+                    contribuição ativa para resultados de equipe.
                 </p>
             </section>
 
-            <section id="sec3">
+            <section id="sec3" class="centralizar">
                 <h2>Resumo de Qualificações</h2>
                 <p>
-                    Profissional proativo, com facilidade de comunicação e trabalho em equipe. Alta capacidade de adaptação a novas situações e mudanças, com forte disposição para aprenser e se desenvolver profissionalmente. Experiência como empreendedor e em setores variados como controle operacional, vendas e marketing digital.
+                    Profissional proativo, com facilidade de comunicação e trabalho em equipe. Alta capacidade de
+                    adaptação a novas situações e mudanças, com forte disposição para aprenser e se desenvolver
+                    profissionalmente. Experiência como empreendedor e em setores variados como controle operacional,
+                    vendas e marketing digital.
                 </p>
             </section>
 
-            <section id="sec4">
+            <section id="sec4" class="centralizar">
                 <h2>Experiência Profissional</h2>
-                <b>Norpave Londrina</b>
+                <b>Norpave Londrina</b> <!-- tag utilizada para deixar o texto em negrito-->
                 <ul>
                     <li>Vendedor Peças Atacado — 07/2025 e atualmente</li>
                     <li>Atendimento ao público, cadastro e venda de peças.</li>
                 </ul>
                 <b>Meeting Car - Serviços Automotivos</b>
-                    <ul>
-                        <li>Sócio-Proprietário — 2021 a 06/2025</li>
-                        <li>Responsável por orçamentos, compra de peças e gestão de serviços técnicos.</li>
-                        <li>Executa preparação, pintura, polimento e estética automotiva.</li>
-                        <li>Coordenação da equipe de trabalho e atendimento ao cliente.
-                        </li>
-                    </ul>
-                    <b>Fatto a Mano</b>
+                <ul>
+                    <li>Sócio-Proprietário — 2021 a 06/2025</li>
+                    <li>Responsável por orçamentos, compra de peças e gestão de serviços técnicos.</li>
+                    <li>Executa preparação, pintura, polimento e estética automotiva.</li>
+                    <li>Coordenação da equipe de trabalho e atendimento ao cliente.
+                    </li>
+                </ul>
+                <b>Fatto a Mano</b>
                 <ul>
                     <li>Vendedor — 1 mês em 2022</li>
                     <li>Atendimento ao público e vendas.</li>
@@ -94,11 +169,83 @@
                     <li>Atividades administrativas diversas, suporte a setores internos.</li>
                 </ul>
             </section>
-            
-            <section id="sec5">
 
+            <section id="sec6" class="centralizar">
+                <h2>Formação Acadêmica</h2>
+                <b>Engenharia de Software</b>
+                <ul>
+                    <li><em>(Cursando)</em> <!-- tag para deixar o texto em italico-->
+                        Universidade Positivo Londrina</li>
+                    <li>2025 - 2029</li>
+                </ul>
+                <ul>
+                    <b>Inglês</b>
+                    <li><em>(Cursando)</em>
+                        Haward - Escola de Inglês</li>
+                    <li>2025 - 2027</li>
+                </ul>
+                <ul>
+                    <b>HTML, CSS e JavaScript</b>
+                    <li>
+                        Udemy</li>
+                    <li>Concluido em 2025</li>
+                </ul>
+                <ul>
+                    <b>Técnico em Estética Automotiva</b>
+                    <li>
+                        Gts Cursos Automotivos</li>
+                    <li>Concluido em 2021</li>
+                </ul>
+                <ul>
+                    <b>Técnico em Colorimetra</b>
+                    <li> CTR Automotivo
+                    </li>
+                    <li>Concluido em 2024</li>
+                </ul>
+            </section>
+            <section id="sec6" class="centralizar">
+                <h2>Habilidades</h2>
+                <ul>
+                    <li>Comunicação Interpessoal</li>
+                    <li>Trabalho em equipe</li>
+                    <li>Aprendizado rápido</li>
+                    <li>Flexibilidade e adaptabilidade</li>
+                    <li>Liderança e gestão de equipe</li>
+                </ul>
             </section>
         </div>
     </div>
+    <div id="rodape" class="centralizar">
+
+        <a href="https://www.linkedin.com/in/felipe-trindade-5b4baa196" target="_blank">
+            <span class="icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="black" class="bi bi-linkedin"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                </svg>
+            </span>
+        </a>
+        <a href="https://www.instagram.com/trindadee.felipe" target="_blank">
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-instagram" viewBox="0 0 16 16">
+                    <path
+                        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334" />
+                </svg>
+            </span>
+        </a>
+        <a href="https://github.com/Trindadefelipe" target="_blank">
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                </svg>
+            </span>
+        </a>
+
+    </div>
 </body>
+
 </html>
